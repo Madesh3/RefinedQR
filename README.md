@@ -2,6 +2,13 @@
 
 RefinedQR is a QR code generator focused on clean, premium, brand-ready output. It’s built as a modern React + TypeScript + Tailwind application so it’s easy to extend and customize.
 
+
+
+<img width="2366" height="1656" alt="image" src="https://github.com/user-attachments/assets/915382b8-dacd-431f-aff1-3e9dcb57ff41" />
+
+
+
+
 ## Features
 
 - **Custom content** – generate QR codes for URLs or any text.
